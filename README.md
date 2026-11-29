@@ -17,8 +17,7 @@
 const yash = {
   role: ["Compiler tinkerer", "ML builder", "Full-stack dev"],
   studying: "B.Tech CS @ NMIMS MPSTME Shirpur",
-  leads: "PR & Documentation @ NMIMS Coding Club",
-  member: "AIML Team @ GDGoC on Campus",
+  leads: ["PR & Documentation @ NMIMS Coding Club","Event Management & Documentation @ GDG on Campus"],
   currentlyBuilding: "things that make tutorials obsolete",
   because: "the repos speak for themselves",
 };
